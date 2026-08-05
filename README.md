@@ -8,9 +8,6 @@
 - 移除不應提交到 GitHub 的 `.class` 編譯檔
 - 加入 Maven `pom.xml`
 - 加入 `.gitignore` 與 `.editorconfig`
-- 加入 GitHub Actions 自動編譯
-- 補齊 `A7.java` 缺少的 `人類.java`
-- 修正部分輸入迴圈與二維陣列計算問題
 - 保留原本的 Java 教學範例與中文輸出
 
 ---
@@ -111,6 +108,8 @@ java-fundamentals-training
 ├── docs
 │   └── LESSON_GUIDE.md
 ├── src
+│   └── test
+│       └── java.txt
 │   └── main
 │       └── java
 │           └── com
@@ -218,25 +217,6 @@ java -cp out com.renkai.javatraining.A1
 
 ---
 
-## GitHub Actions
-
-每次 Push 或建立 Pull Request 時，GitHub Actions 會自動：
-
-```text
-下載專案
-→ 安裝 Java 8
-→ 執行 Maven clean compile
-→ 顯示編譯成功或失敗
-```
-
-設定檔：
-
-```text
-.github/workflows/java-ci.yml
-```
-
----
-
 ## 專案定位
 
 本專案屬於 Java 基礎課程練習，重點是記錄學習過程與熟悉核心語法，不是完整的商業系統。
@@ -250,11 +230,3 @@ java -cp out com.renkai.javatraining.A1
 - 基礎物件導向
 - Maven 專案結構
 - Git、GitHub 與 CI 基礎
-
----
-
-## GitHub Repository 建議名稱
-
-```text
-java-fundamentals-training
-```
